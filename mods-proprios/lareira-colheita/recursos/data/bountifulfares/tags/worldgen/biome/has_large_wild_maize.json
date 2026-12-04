@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#lareira_colheita:quente_seco",
+      "required": false
+    }
+  ]
+}

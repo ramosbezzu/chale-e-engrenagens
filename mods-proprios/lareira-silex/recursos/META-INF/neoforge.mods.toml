@@ -1,0 +1,35 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "lareira_silex"
+version = "${versao}"
+displayName = "Lareira Sílex"
+authors = "Lareira"
+description = '''
+Receitas proprias dos packs da Lareira para gastar sílex no Create.
+1.0.0: Triturador ou Mó: 1 sílex dá 50% de chance de pólvora e 50% de redstone.
+Compactador: 64 blocos de sílex (Supplementaries) dão 70% de chance de diamante e 30% de bloco de carvão.
+'''
+
+[[dependencies.lareira_silex]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.lareira_silex]]
+modId = "create"
+type = "required"
+versionRange = "[6.0,7)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_silex]]
+modId = "supplementaries"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"

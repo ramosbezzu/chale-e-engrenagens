@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#lareira_colheita:campo",
+      "required": false
+    },
+    {
+      "id": "#lareira_colheita:floresta_temperada",
+      "required": false
+    }
+  ]
+}

@@ -84,13 +84,15 @@ def main():
     shutil.rmtree(obj, ignore_errors=True)
     obj.mkdir(parents=True)
     fontes = sorted((mod / "src").rglob("*.java"))
-    lista = obj.parent / f"{meta['jar']}.args"
-    aspas = lambda s: '"' + str(s).replace("\\", "/") + '"'
-    lista.write_text("\n".join(["--release 21", "-proc:none", "-g", "-encoding UTF-8", "-Xlint:-classfile", "-nowarn",
-                                "-d " + aspas(obj), "-cp " + aspas(os.pathsep.join(classpath()))] + [aspas(f) for f in fontes]), encoding="utf-8")
-    r = subprocess.run([str(bin_ / ("javac.exe" if WIN else "javac")), f"@{lista}"], capture_output=True, text=True)
-    if r.returncode != 0:
-        raise SystemExit("nao compilou:\n" + r.stdout + r.stderr)
+    # Mod so de dados (receitas, tags; modLoader "lowcodefml"): nada para compilar.
+    if fontes:
+        lista = obj.parent / f"{meta['jar']}.args"
+        aspas = lambda s: '"' + str(s).replace("\\", "/") + '"'
+        lista.write_text("\n".join(["--release 21", "-proc:none", "-g", "-encoding UTF-8", "-Xlint:-classfile", "-nowarn",
+                                    "-d " + aspas(obj), "-cp " + aspas(os.pathsep.join(classpath()))] + [aspas(f) for f in fontes]), encoding="utf-8")
+        r = subprocess.run([str(bin_ / ("javac.exe" if WIN else "javac")), f"@{lista}"], capture_output=True, text=True)
+        if r.returncode != 0:
+            raise SystemExit("nao compilou:\n" + r.stdout + r.stderr)
 
     arquivos = {"META-INF/MANIFEST.MF": b"Manifest-Version: 1.0\r\n\r\n"}
     for base in (mod / "recursos", obj):

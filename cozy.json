@@ -2,7 +2,7 @@
   "id": "chale",
   "name": "Chale & Engrenagens",
   "titulo": "Chalé & Engrenagens",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "summary": "Vanilla plus cozy em NeoForge 1.21.1: Create com eletricidade, armas e canhões, Create Aeronautics, AE2, Immersive Engineering, comidas, biomas, animais, decoração de Natal e casa tecnológica, otimizado para PC fraco.",
   "minecraft": "1.21.1",
   "neoforge": "21.1.265",
@@ -12,7 +12,10 @@
   "marcador_antigo": "chale-e-engrenagens.txt",
   "overrides": "overrides-cozy",
   "pins": {
-    "create-steam-n-rails-1.21.1": "0.3.0-beta.2+neoforge-mc1.21.1"
+    "create-steam-n-rails-1.21.1": "0.3.0-beta.2+neoforge-mc1.21.1",
+    "quick-skin": "mc1.21.1-v4.2.0-neoforge",
+    "vista_tv": "1.21.1-5.6.9",
+    "badoptimizations": "2.4.1"
   },
   "mods": {
     "Nucleo": [
@@ -198,7 +201,9 @@
     "fresh-animations"
   ],
   "proprios": [
-    "lareira-fixes"
+    "lareira-fixes",
+    "lareira-silex",
+    "lareira-colheita"
   ],
   "ajustes": [
     {
@@ -258,6 +263,25 @@
     }
   ],
   "historico": [
+    {
+      "versao": "1.5.0",
+      "data": "2026-12-04",
+      "titulo": "Sílex vira tesouro e frutas pelo mundo todo",
+      "novidades": [
+        "Sílex finalmente serve para alguma coisa: no Triturador ou na Mó do Create, cada sílex tem 50% de chance de virar pólvora e 50% de virar redstone",
+        "E para os corajosos: 64 blocos de sílex no Compactador do Create têm 70% de chance de virar um diamante e 30% de virar um bloco de carvão",
+        "Frutas e hortas silvestres agora nascem também nos biomas do Biomes O' Plenty e do Terralith: árvores de maçã, pera, laranja, limão, figo, manga, pêssego e companhia, mirtilo nas florestas frias, abacaxi na praia, uvas e macieiras do Vinery nos campos, pimentão, café e algodão",
+        "As frutas novas só aparecem em partes do mapa que ainda não foram exploradas",
+        "Atualizações de vários mods: Create Aeronautics, Supplementaries, mochilas e baús Sophisticated, EasyLAN, Waystones e outros"
+      ],
+      "compativel": [
+        "Mundos da 1.4.2 abrem normalmente",
+        "Nada some do mundo: só entram receitas e lugares novos para as plantas nascerem"
+      ],
+      "incompativel": [
+        "Quem joga junto precisa atualizar junto: abra o Lareira e clique em Atualizar antes de entrar"
+      ]
+    },
     {
       "versao": "1.4.2",
       "data": "2026-11-25",

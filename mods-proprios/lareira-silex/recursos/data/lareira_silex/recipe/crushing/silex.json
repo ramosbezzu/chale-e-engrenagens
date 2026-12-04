@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:flint"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "minecraft:gunpowder",
+      "chance": 0.5
+    },
+    {
+      "id": "minecraft:redstone",
+      "chance": 0.5
+    }
+  ]
+}

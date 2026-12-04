@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#lareira_colheita:praia",
+      "required": false
+    },
+    {
+      "id": "#lareira_colheita:deserto",
+      "required": false
+    }
+  ]
+}

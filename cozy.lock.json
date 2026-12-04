@@ -3,14 +3,14 @@
     "slug": "additional-enchanted-miner",
     "title": "Additional Enchanted Miner",
     "group": "Ferramentas",
-    "version": "21.1.170",
+    "version": "21.1.171",
     "type": "release",
-    "published": "2026-11-09",
+    "published": "2026-11-28",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "AdditionalEnchantedMiner-1.21.1-neoforge-21.1.170.jar",
+    "file": "AdditionalEnchantedMiner-1.21.1-neoforge-21.1.171.jar",
     "license": "LGPL-3.0-only"
   },
   {
@@ -101,14 +101,14 @@
     "slug": "amendments",
     "title": "Amendments",
     "group": "Decoracao",
-    "version": "1.21-2.2.7",
+    "version": "1.21-2.3.4",
     "type": "release",
-    "published": "2026-10-31",
+    "published": "2026-12-02",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "amendments-1.21-2.2.7-neoforge.jar",
+    "file": "amendments-1.21-2.3.4-neoforge.jar",
     "license": "LicenseRef-Supplementaries-Team-License-1.1"
   },
   {
@@ -207,20 +207,20 @@
       "server": "unsupported"
     },
     "file": "BadOptimizations-2.4.1-1.21.1.jar",
-    "license": "MIT"
+    "license": "ISC"
   },
   {
     "slug": "balm",
     "title": "Balm",
     "group": "Dependencias",
-    "version": "21.0.67+neoforge-1.21.1",
+    "version": "21.0.68+neoforge-1.21.1",
     "type": "release",
-    "published": "2026-11-02",
+    "published": "2026-12-04",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "balm-neoforge-1.21.1-21.0.67.jar",
+    "file": "balm-neoforge-1.21.1-21.0.68.jar",
     "license": "LicenseRef-All-Rights-Reserved"
   },
   {
@@ -451,14 +451,14 @@
     "slug": "cooking-for-blockheads",
     "title": "Cooking for Blockheads",
     "group": "Comidas",
-    "version": "21.1.25+neoforge-1.21.1",
+    "version": "21.1.26+neoforge-1.21.1",
     "type": "release",
-    "published": "2026-11-16",
+    "published": "2026-12-04",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "cookingforblockheads-neoforge-1.21.1-21.1.25.jar",
+    "file": "cookingforblockheads-neoforge-1.21.1-21.1.26.jar",
     "license": "LicenseRef-All-Rights-Reserved"
   },
   {
@@ -507,14 +507,14 @@
     "slug": "create-aeronautics",
     "title": "Create Aeronautics",
     "group": "Veiculos",
-    "version": "1.3.2+mc1.21.1",
+    "version": "1.3.3+mc1.21.1",
     "type": "release",
-    "published": "2026-08-29",
+    "published": "2026-11-20",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "create-aeronautics-bundled-1.21.1-1.3.2.jar",
+    "file": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
     "license": "LicenseRef-Simulated-Project-License"
   },
   {
@@ -605,14 +605,14 @@
     "slug": "create-connected",
     "title": "Create: Connected",
     "group": "Addons do Create",
-    "version": "1.3.3-mc1.21.1",
+    "version": "1.3.4-mc1.21.1",
     "type": "release",
-    "published": "2026-08-31",
+    "published": "2026-11-28",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "create_connected-1.3.3-mc1.21.1.jar",
+    "file": "create_connected-1.3.4-mc1.21.1.jar",
     "license": "AGPL-3.0-or-later"
   },
   {
@@ -689,14 +689,14 @@
     "slug": "create-solar-punk",
     "title": "Create: Solarpunk",
     "group": "Tecnologia",
-    "version": "2.1.0-1.21.1",
+    "version": "2.2.1-1.21.1",
     "type": "release",
-    "published": "2026-11-09",
+    "published": "2026-11-23",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "solarpunk-2.1.0-1.21.1.jar",
+    "file": "solarpunk-2.2.1-1.21.1.jar",
     "license": "LicenseRef-All-Rights-Reserved"
   },
   {
@@ -731,28 +731,28 @@
     "slug": "createnuclear",
     "title": "Create Nuclear",
     "group": "Tecnologia",
-    "version": "2.0.1",
+    "version": "2.0.2",
     "type": "release",
-    "published": "2026-11-07",
+    "published": "2026-11-22",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "createnuclear-2.0.1-neoforge.jar",
+    "file": "createnuclear-2.0.2-neoforge.jar",
     "license": "LGPL-3.0-only"
   },
   {
     "slug": "creativecore",
     "title": "CreativeCore",
     "group": "Dependencias",
-    "version": "2.13.54",
+    "version": "2.13.57",
     "type": "release",
-    "published": "2026-11-10",
+    "published": "2026-12-01",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "CreativeCore_NEOFORGE_v2.13.54_mc1.21.1.jar",
+    "file": "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
     "license": "LGPL-3.0-only"
   },
   {
@@ -829,14 +829,14 @@
     "slug": "easylan",
     "title": "EasyLAN",
     "group": "Qualidade de vida",
-    "version": "v1.6a",
-    "type": "alpha",
-    "published": "2026-05-19",
+    "version": "v1.6",
+    "type": "release",
+    "published": "2026-11-23",
     "env": {
       "client": "required",
       "server": "unsupported"
     },
-    "file": "EasyLAN-neoforge-1.21.1-v1.6a.jar",
+    "file": "EasyLAN-neoforge-1.21.1-v1.6.jar",
     "license": "GPL-3.0-or-later"
   },
   {
@@ -857,42 +857,42 @@
     "slug": "entity-model-features",
     "title": "[EMF] Entity Model Features",
     "group": "Chat e animacoes",
-    "version": "3.3.12-neoforge-1.21",
+    "version": "3.3.15-neoforge-1.21",
     "type": "release",
-    "published": "2026-10-15",
+    "published": "2026-11-29",
     "env": {
       "client": "required",
       "server": "unsupported"
     },
-    "file": "entity_model_features-3.3.12-1.21-neoforge.jar",
+    "file": "entity_model_features-3.3.15-1.21-neoforge.jar",
     "license": "LGPL-3.0-only"
   },
   {
     "slug": "entityculling",
     "title": "Entity Culling",
     "group": "Performance",
-    "version": "1.12.1",
+    "version": "1.12.2",
     "type": "release",
-    "published": "2026-11-13",
+    "published": "2026-11-22",
     "env": {
       "client": "required",
       "server": "unsupported"
     },
-    "file": "entityculling-neoforge-1.12.1-mc1.21.1.jar",
+    "file": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
     "license": "LicenseRef-tr7zw-Protective-License"
   },
   {
     "slug": "entitytexturefeatures",
     "title": "[ETF] Entity Texture Features",
     "group": "Dependencias",
-    "version": "7.2.7-neoforge-1.21",
+    "version": "7.2.8-neoforge-1.21",
     "type": "release",
-    "published": "2026-11-03",
+    "published": "2026-11-29",
     "env": {
       "client": "required",
       "server": "unsupported"
     },
-    "file": "entity_texture_features-7.2.7-1.21-neoforge.jar",
+    "file": "entity_texture_features-7.2.8-1.21-neoforge.jar",
     "license": "LGPL-3.0-only"
   },
   {
@@ -977,7 +977,7 @@
       "server": "required"
     },
     "file": "FastFurnace-1.21.1-9.0.1.jar",
-    "license": "MIT"
+    "license": "LicenseRef-All-Rights-Reserved"
   },
   {
     "slug": "fastsuite",
@@ -991,7 +991,7 @@
       "server": "required"
     },
     "file": "FastSuite-1.21.1-6.0.7.jar",
-    "license": "MIT"
+    "license": "LicenseRef-All-Rights-Reserved"
   },
   {
     "slug": "fastworkbench",
@@ -1005,7 +1005,7 @@
       "server": "required"
     },
     "file": "FastWorkbench-1.21.1-9.1.3.jar",
-    "license": "MIT"
+    "license": "LicenseRef-All-Rights-Reserved"
   },
   {
     "slug": "ferrite-core",
@@ -1025,56 +1025,56 @@
     "slug": "friends-and-foes-forge",
     "title": "Friends&Foes (Forge/NeoForge)",
     "group": "Animais",
-    "version": "neoforge-5.0.5+mc1.21.1",
+    "version": "neoforge-5.0.6+mc1.21.1",
     "type": "release",
-    "published": "2026-11-16",
+    "published": "2026-11-30",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "friendsandfoes-neoforge-5.0.5+mc1.21.1.jar",
+    "file": "friendsandfoes-neoforge-5.0.6+mc1.21.1.jar",
     "license": "CC-BY-NC-ND-4.0"
   },
   {
     "slug": "fruits-delight",
     "title": "Fruits Delight",
     "group": "Comidas",
-    "version": "1.2.14",
+    "version": "1.2.14+2",
     "type": "release",
-    "published": "2026-05-09",
+    "published": "2026-11-24",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "fruitsdelight-1.2.14.jar",
+    "file": "fruitsdelight-1.2.14+2.jar",
     "license": "LGPL-2.1-only"
   },
   {
     "slug": "fwa",
     "title": "Fancy World Animations [FWA]",
     "group": "Chat e animacoes",
-    "version": "1.3.7-patch.2",
+    "version": "1.3.10",
     "type": "release",
-    "published": "2026-11-17",
+    "published": "2026-11-23",
     "env": {
       "client": "required",
       "server": "unsupported"
     },
-    "file": "fwa+1.21.1-neoforge-1.3.7-patch.2.jar",
+    "file": "fwa+1.21.1-neoforge-1.3.10.jar",
     "license": "MIT"
   },
   {
     "slug": "geckolib",
     "title": "Geckolib",
     "group": "Dependencias",
-    "version": "4.9.3",
+    "version": "4.9.6",
     "type": "release",
-    "published": "2026-09-16",
+    "published": "2026-11-30",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "geckolib-neoforge-1.21.1-4.9.3.jar",
+    "file": "geckolib-neoforge-1.21.1-4.9.6.jar",
     "license": "MIT"
   },
   {
@@ -1151,14 +1151,14 @@
     "slug": "hypertube",
     "title": "Create: Hypertubes",
     "group": "Addons do Create",
-    "version": "0.6.0",
+    "version": "0.6.1",
     "type": "release",
-    "published": "2026-07-30",
+    "published": "2026-11-19",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "create_hypertube-0.6.0-NEOFORGE.jar",
+    "file": "create_hypertube-0.6.1-NEOFORGE.jar",
     "license": "Apache-2.0"
   },
   {
@@ -1344,17 +1344,31 @@
     "license": "MPL-2.0"
   },
   {
-    "slug": "lets-do-meadow",
-    "title": "[Let's Do] Meadow",
-    "group": "Comidas",
-    "version": "1.4.10",
+    "slug": "lets-do-foundation",
+    "title": "[Let's Do] Foundation",
+    "group": "Dependencias",
+    "version": "1.1.0-neoforge",
     "type": "release",
-    "published": "2026-10-18",
+    "published": "2026-11-21",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "letsdo-meadow-neoforge-1.4.10.jar",
+    "file": "letsdo-foundation-neoforge-1.1.0.jar",
+    "license": "LicenseRef-All-Rights-Reserved"
+  },
+  {
+    "slug": "lets-do-meadow",
+    "title": "[Let's Do] Meadow",
+    "group": "Comidas",
+    "version": "1.4.11",
+    "type": "release",
+    "published": "2026-11-23",
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "file": "letsdo-meadow-neoforge-1.4.11.jar",
     "license": "LicenseRef-custom"
   },
   {
@@ -1613,28 +1627,28 @@
     "slug": "modernfix",
     "title": "ModernFix",
     "group": "Performance",
-    "version": "5.27.27+mc1.21.1",
+    "version": "5.28.0+mc1.21.1",
     "type": "release",
-    "published": "2026-10-24",
+    "published": "2026-11-28",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+    "file": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
     "license": "LGPL-3.0-only"
   },
   {
     "slug": "moonlight",
     "title": "Moonlight Lib",
     "group": "Dependencias",
-    "version": "1.21.1-3.8.3",
+    "version": "1.21.1-3.9.2",
     "type": "release",
-    "published": "2026-11-09",
+    "published": "2026-12-02",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "moonlight-1.21.1-3.8.3-neoforge.jar",
+    "file": "moonlight-1.21.1-3.9.2-neoforge.jar",
     "license": "LicenseRef-LGPL-with-additional-dependency-clause"
   },
   {
@@ -1725,14 +1739,14 @@
     "slug": "nexuslib",
     "title": "NexusLib",
     "group": "Dependencias",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "type": "release",
-    "published": "2026-11-18",
+    "published": "2026-12-02",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "nexuslib-neoforge-1.21.1-1.2.1.jar",
+    "file": "nexuslib-neoforge-1.21.1-1.2.2.jar",
     "license": "LicenseRef-Custom"
   },
   {
@@ -1865,14 +1879,14 @@
     "slug": "reeses-sodium-options",
     "title": "Reese's Sodium Options",
     "group": "Performance",
-    "version": "mc1.21.1-2.2.4+neoforge",
+    "version": "mc1.21.1-2.2.6+neoforge",
     "type": "release",
-    "published": "2026-09-16",
+    "published": "2026-11-21",
     "env": {
       "client": "required",
       "server": "unsupported"
     },
-    "file": "reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar",
+    "file": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
     "license": "MIT"
   },
   {
@@ -1907,14 +1921,14 @@
     "slug": "rightclickharvest",
     "title": "RightClickHarvest",
     "group": "Facilitadores",
-    "version": "4.7.1+1.21.1",
+    "version": "4.7.2+1.21.1",
     "type": "release",
-    "published": "2026-11-15",
+    "published": "2026-11-22",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "rightclickharvest-neoforge-4.7.1+1.21.1.jar",
+    "file": "rightclickharvest-neoforge-4.7.2-1.21.1.jar",
     "license": "MIT"
   },
   {
@@ -2033,63 +2047,63 @@
     "slug": "sophisticated-backpacks",
     "title": "Sophisticated Backpacks",
     "group": "Storage",
-    "version": "1.21.1-3.26.21.2249",
+    "version": "1.21.1-3.26.23.2263",
     "type": "release",
-    "published": "2026-11-09",
+    "published": "2026-11-22",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "sophisticatedbackpacks-1.21.1-3.26.21.2249.jar",
+    "file": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
     "license": "LicenseRef-All-Rights-Reserved"
   },
   {
     "slug": "sophisticated-core",
     "title": "Sophisticated Core",
     "group": "Dependencias",
-    "version": "1.21.1-1.5.38.2484",
+    "version": "1.21.1-1.5.44.2506",
     "type": "release",
-    "published": "2026-11-16",
+    "published": "2026-11-29",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "sophisticatedcore-1.21.1-1.5.38.2484.jar",
+    "file": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
     "license": "LicenseRef-All-Rights-Reserved"
   },
   {
     "slug": "sophisticated-storage",
     "title": "Sophisticated Storage",
     "group": "Storage",
-    "version": "1.21.1-1.6.19.2234",
+    "version": "1.21.1-1.6.24.2256",
     "type": "release",
-    "published": "2026-11-16",
+    "published": "2026-11-30",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "sophisticatedstorage-1.21.1-1.6.19.2234.jar",
+    "file": "sophisticatedstorage-1.21.1-1.6.24.2256.jar",
     "license": "LicenseRef-All-Rights-Reserved"
   },
   {
     "slug": "sophisticated-storage-create-integration",
     "title": "Sophisticated Storage Create Integration",
     "group": "Storage",
-    "version": "1.21.1-0.1.23.246",
+    "version": "1.21.1-0.1.25.260",
     "type": "release",
-    "published": "2026-10-12",
+    "published": "2026-11-29",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar",
+    "file": "sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
     "license": "LicenseRef-All-Rights-Reserved"
   },
   {
     "slug": "spark",
     "title": "spark",
     "group": "Performance",
-    "version": "1.10.124-neoforge-1.21.1",
+    "version": "1.10.124-neoforge",
     "type": "release",
     "published": "2025-02-23",
     "env": {
@@ -2173,14 +2187,14 @@
     "slug": "supplementaries",
     "title": "Supplementaries",
     "group": "Decoracao",
-    "version": "1.21.1-4.1.3",
+    "version": "1.21.1-4.1.4",
     "type": "release",
-    "published": "2026-11-18",
+    "published": "2026-11-20",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+    "file": "supplementaries-1.21.1-4.1.4-neoforge.jar",
     "license": "LicenseRef-Supplementaries-Team-License"
   },
   {
@@ -2313,14 +2327,14 @@
     "slug": "waystones",
     "title": "Waystones",
     "group": "Qualidade de vida",
-    "version": "21.1.47+neoforge-1.21.1",
+    "version": "21.1.48+neoforge-1.21.1",
     "type": "release",
-    "published": "2026-11-15",
+    "published": "2026-12-04",
     "env": {
       "client": "required",
       "server": "required"
     },
-    "file": "waystones-neoforge-1.21.1-21.1.47.jar",
+    "file": "waystones-neoforge-1.21.1-21.1.48.jar",
     "license": "LicenseRef-All-Rights-Reserved"
   },
   {
@@ -2439,14 +2453,14 @@
     "slug": "complementary-reimagined",
     "title": "Complementary Shaders - Reimagined",
     "group": "Shaders",
-    "version": "r5.10",
+    "version": "r5.10.1",
     "type": "release",
-    "published": "2026-11-18",
+    "published": "2026-12-03",
     "env": {
       "client": "required",
       "server": "unsupported"
     },
-    "file": "ComplementaryReimagined_r5.10.zip",
+    "file": "ComplementaryReimagined_r5.10.1.zip",
     "license": "LicenseRef-Custom"
   },
   {
@@ -2475,6 +2489,34 @@
       "server": "required"
     },
     "file": "lareira-fixes-1.0.0.jar",
+    "license": "MIT"
+  },
+  {
+    "slug": "lareira-silex",
+    "title": "Lareira Sílex",
+    "group": "Proprios",
+    "version": "1.0.0",
+    "type": "release",
+    "published": null,
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "file": "lareira-silex-1.0.0.jar",
+    "license": "MIT"
+  },
+  {
+    "slug": "lareira-colheita",
+    "title": "Lareira Colheita",
+    "group": "Proprios",
+    "version": "1.0.0",
+    "type": "release",
+    "published": null,
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "file": "lareira-colheita-1.0.0.jar",
     "license": "MIT"
   }
 ]

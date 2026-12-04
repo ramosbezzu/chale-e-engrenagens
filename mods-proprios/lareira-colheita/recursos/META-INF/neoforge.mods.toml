@@ -1,0 +1,63 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "lareira_colheita"
+version = "${versao}"
+displayName = "Lareira Colheita"
+authors = "Lareira"
+description = '''
+Frutas e plantas silvestres do Fruits Delight, Bountiful Fares, Rustic Delight e Vinery nascendo tambem nos biomas do
+Biomes O' Plenty e do Terralith (os mods so listam biomas do vanilla).
+1.0.0: so tags de bioma, nenhum bloco ou item novo.
+'''
+
+[[dependencies.lareira_colheita]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.lareira_colheita]]
+modId = "fruitsdelight"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_colheita]]
+modId = "bountifulfares"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_colheita]]
+modId = "vinery"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_colheita]]
+modId = "biomesoplenty"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_colheita]]
+modId = "terralith"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_colheita]]
+modId = "rusticdelight"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"

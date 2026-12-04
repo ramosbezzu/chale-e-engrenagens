@@ -2,7 +2,7 @@
  "formato": 1,
  "id": "chale",
  "nome": "Chalé & Engrenagens",
- "versao": "1.4.2",
+ "versao": "1.5.0",
  "resumo": "Vanilla plus cozy em NeoForge 1.21.1: Create com eletricidade, armas e canhões, Create Aeronautics, AE2, Immersive Engineering, comidas, biomas, animais, decoração de Natal e casa tecnológica, otimizado para PC fraco.",
  "minecraft": "1.21.1",
  "neoforge": "21.1.265",
@@ -12,10 +12,10 @@
  "marcadorAntigo": "chale-e-engrenagens.txt",
  "arquivos": [
   {
-   "caminho": "mods/AdditionalEnchantedMiner-1.21.1-neoforge-21.1.170.jar",
-   "sha1": "9b99d31fe49f0286b41753d80d78f461d62d80af",
-   "tamanho": 739892,
-   "url": "https://cdn.modrinth.com/data/jhxX1zVW/versions/vlvu5FZm/AdditionalEnchantedMiner-1.21.1-neoforge-21.1.170.jar"
+   "caminho": "mods/AdditionalEnchantedMiner-1.21.1-neoforge-21.1.171.jar",
+   "sha1": "955b07a01e76c7607687cb141e1d0c6449eda312",
+   "tamanho": 764235,
+   "url": "https://cdn.modrinth.com/data/jhxX1zVW/versions/MbZ6fFih/AdditionalEnchantedMiner-1.21.1-neoforge-21.1.171.jar"
   },
   {
    "caminho": "mods/addonslib-neoforge-1.21.1-1.14.jar",
@@ -54,10 +54,10 @@
    "url": "https://cdn.modrinth.com/data/fM515JnW/versions/WGalCQAo/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar"
   },
   {
-   "caminho": "mods/amendments-1.21-2.2.7-neoforge.jar",
-   "sha1": "f8db6e9b5610fab90a7c545c374feb9140fc7832",
-   "tamanho": 1212703,
-   "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/w19mjFoT/amendments-1.21-2.2.7-neoforge.jar"
+   "caminho": "mods/amendments-1.21-2.3.4-neoforge.jar",
+   "sha1": "480bc8b7bc3c4b2e05b244febaf396d66446beea",
+   "tamanho": 1249888,
+   "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/7Co35kkH/amendments-1.21-2.3.4-neoforge.jar"
   },
   {
    "caminho": "mods/another_furniture-neoforge-4.0.3.jar",
@@ -102,10 +102,10 @@
    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/S2qthD5S/BadOptimizations-2.4.1-1.21.1.jar"
   },
   {
-   "caminho": "mods/balm-neoforge-1.21.1-21.0.67.jar",
-   "sha1": "68c95ca8a6a87d26199d43ff6978bc94949329e3",
-   "tamanho": 786010,
-   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/gMedgtzL/balm-neoforge-1.21.1-21.0.67.jar"
+   "caminho": "mods/balm-neoforge-1.21.1-21.0.68.jar",
+   "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+   "tamanho": 786009,
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar"
   },
   {
    "caminho": "mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
@@ -204,10 +204,10 @@
    "url": "https://cdn.modrinth.com/data/lGffrQ3O/versions/lycKbfGw/configurable-3.5.3%2B1.21.1-neoforge.jar"
   },
   {
-   "caminho": "mods/cookingforblockheads-neoforge-1.21.1-21.1.25.jar",
-   "sha1": "aa09d3801fa6534a07ae1572fece23ca7f5ff852",
-   "tamanho": 1266873,
-   "url": "https://cdn.modrinth.com/data/vJnhuDde/versions/ZjiYlt4A/cookingforblockheads-neoforge-1.21.1-21.1.25.jar"
+   "caminho": "mods/cookingforblockheads-neoforge-1.21.1-21.1.26.jar",
+   "sha1": "c9684a4ed229c7ff0fed0f6b61c0741d291463ae",
+   "tamanho": 1270630,
+   "url": "https://cdn.modrinth.com/data/vJnhuDde/versions/kwme0Brg/cookingforblockheads-neoforge-1.21.1-21.1.26.jar"
   },
   {
    "caminho": "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar",
@@ -228,10 +228,10 @@
    "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar"
   },
   {
-   "caminho": "mods/create-aeronautics-bundled-1.21.1-1.3.2.jar",
-   "sha1": "ddbe9cbc25e8f663218aa1e9fdfc4b99f0e11e4b",
-   "tamanho": 33123131,
-   "url": "https://cdn.modrinth.com/data/oWaK0Q19/versions/44pLdPGg/create-aeronautics-bundled-1.21.1-1.3.2.jar"
+   "caminho": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+   "sha1": "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
+   "tamanho": 33133981,
+   "url": "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar"
   },
   {
    "caminho": "mods/aeronauticscompat-1.1.3.jar",
@@ -270,10 +270,10 @@
    "url": "https://cdn.modrinth.com/data/btq68HMO/versions/qZxkZR8W/create-central-kitchen-2.6.2b.jar"
   },
   {
-   "caminho": "mods/create_connected-1.3.3-mc1.21.1.jar",
-   "sha1": "96ae45fa44cd7028a31b9613cb672009e811b145",
-   "tamanho": 6786783,
-   "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/Xe7EqzfQ/create_connected-1.3.3-mc1.21.1.jar"
+   "caminho": "mods/create_connected-1.3.4-mc1.21.1.jar",
+   "sha1": "62d5040bc2411dda50b09187d721388255b285a1",
+   "tamanho": 6806594,
+   "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar"
   },
   {
    "caminho": "mods/createdeco-2.1.3.jar",
@@ -306,10 +306,10 @@
    "url": "https://cdn.modrinth.com/data/gLTAirKi/versions/ZWQs6qLV/create_quarry-1.1.0.jar"
   },
   {
-   "caminho": "mods/solarpunk-2.1.0-1.21.1.jar",
-   "sha1": "210b4716f6dab9e1996c2735c4358d07f0049a1b",
-   "tamanho": 3894195,
-   "url": "https://cdn.modrinth.com/data/kAynBp83/versions/l0ePWHkF/solarpunk-2.1.0-1.21.1.jar"
+   "caminho": "mods/solarpunk-2.2.1-1.21.1.jar",
+   "sha1": "1e3e37a2cf2e87651cabd6b149575c14f54b1d7c",
+   "tamanho": 4406848,
+   "url": "https://cdn.modrinth.com/data/kAynBp83/versions/k7N5qFQi/solarpunk-2.2.1-1.21.1.jar"
   },
   {
    "caminho": "mods/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
@@ -324,16 +324,16 @@
    "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar"
   },
   {
-   "caminho": "mods/createnuclear-2.0.1-neoforge.jar",
-   "sha1": "90977ec04d39c5d6de0d715218ef55e3401c4ba4",
-   "tamanho": 8357375,
-   "url": "https://cdn.modrinth.com/data/z611fdf7/versions/zNIyk0mQ/createnuclear-2.0.1-neoforge.jar"
+   "caminho": "mods/createnuclear-2.0.2-neoforge.jar",
+   "sha1": "931b325e98245b9efa1606e44d4c797d249fcf63",
+   "tamanho": 8551251,
+   "url": "https://cdn.modrinth.com/data/z611fdf7/versions/uTHdAs6t/createnuclear-2.0.2-neoforge.jar"
   },
   {
-   "caminho": "mods/CreativeCore_NEOFORGE_v2.13.54_mc1.21.1.jar",
-   "sha1": "07db1f441349db503fc21a146606121747780b7b",
-   "tamanho": 1237192,
-   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/v8QrwctR/CreativeCore_NEOFORGE_v2.13.54_mc1.21.1.jar"
+   "caminho": "mods/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+   "sha1": "52d236cd4c7756544578e1a1e439f088a0d3837c",
+   "tamanho": 1240330,
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/LjSfJJpW/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar"
   },
   {
    "caminho": "mods/cristellib-neoforge-1.21.1-3.1.7.jar",
@@ -366,10 +366,10 @@
    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar"
   },
   {
-   "caminho": "mods/EasyLAN-neoforge-1.21.1-v1.6a.jar",
-   "sha1": "1ef43cb07cf6dabb185bec8f88c6ffd62a7c8eb8",
-   "tamanho": 112385,
-   "url": "https://cdn.modrinth.com/data/GwNdY4Sy/versions/PPv6en73/EasyLAN-neoforge-1.21.1-v1.6a.jar"
+   "caminho": "mods/EasyLAN-neoforge-1.21.1-v1.6.jar",
+   "sha1": "81c3a83e52c3b03254671a99f860145a3384b292",
+   "tamanho": 115304,
+   "url": "https://cdn.modrinth.com/data/GwNdY4Sy/versions/ZX9crfLb/EasyLAN-neoforge-1.21.1-v1.6.jar"
   },
   {
    "caminho": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
@@ -378,22 +378,22 @@
    "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
   },
   {
-   "caminho": "mods/entity_model_features-3.3.12-1.21-neoforge.jar",
-   "sha1": "e9a163b77243cdfcb0ad3d698dc48a60cb8710e9",
-   "tamanho": 656382,
-   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/197m3VoU/entity_model_features-3.3.12-1.21-neoforge.jar"
+   "caminho": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
+   "sha1": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a",
+   "tamanho": 667184,
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/x3RJQhU6/entity_model_features-3.3.15-1.21-neoforge.jar"
   },
   {
-   "caminho": "mods/entityculling-neoforge-1.12.1-mc1.21.1.jar",
-   "sha1": "75671869d5991e7fbeed77f0549501d1368d6f44",
-   "tamanho": 1523607,
-   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/DDaDZQ47/entityculling-neoforge-1.12.1-mc1.21.1.jar"
+   "caminho": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+   "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
+   "tamanho": 1524256,
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar"
   },
   {
-   "caminho": "mods/entity_texture_features-7.2.7-1.21-neoforge.jar",
-   "sha1": "5fd97ee3a0a3bb8c223f26f196bdb5c9e9841923",
-   "tamanho": 811876,
-   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/1DVPB3a4/entity_texture_features-7.2.7-1.21-neoforge.jar"
+   "caminho": "mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
+   "sha1": "f783bb7fee47232bf71c1e47537b3918cb8ee65d",
+   "tamanho": 818036,
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/POS2TzMU/entity_texture_features-7.2.8-1.21-neoforge.jar"
   },
   {
    "caminho": "mods/etched-5.1.0.jar",
@@ -450,28 +450,28 @@
    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar"
   },
   {
-   "caminho": "mods/friendsandfoes-neoforge-5.0.5+mc1.21.1.jar",
-   "sha1": "f82a19b725c2751576aa2d5fe9086eab6aab4ff7",
-   "tamanho": 5280774,
-   "url": "https://cdn.modrinth.com/data/BOCJKD49/versions/SHNibBGE/friendsandfoes-neoforge-5.0.5%2Bmc1.21.1.jar"
+   "caminho": "mods/friendsandfoes-neoforge-5.0.6+mc1.21.1.jar",
+   "sha1": "212942f365f56d67eca71a8135535e6fffa1c4c6",
+   "tamanho": 5277323,
+   "url": "https://cdn.modrinth.com/data/BOCJKD49/versions/lMRlqSX3/friendsandfoes-neoforge-5.0.6%2Bmc1.21.1.jar"
   },
   {
-   "caminho": "mods/fruitsdelight-1.2.14.jar",
-   "sha1": "9e13ddd63337a180c6e69c0b3c7e622f1d27c71a",
-   "tamanho": 1910595,
-   "url": "https://cdn.modrinth.com/data/g6sbyCTu/versions/TWbuEFZt/fruitsdelight-1.2.14.jar"
+   "caminho": "mods/fruitsdelight-1.2.14+2.jar",
+   "sha1": "cc24c655751cb4dbc239e1922e180341263d3b1b",
+   "tamanho": 1929472,
+   "url": "https://cdn.modrinth.com/data/g6sbyCTu/versions/ShFcCgXD/fruitsdelight-1.2.14%2B2.jar"
   },
   {
-   "caminho": "mods/fwa+1.21.1-neoforge-1.3.7-patch.2.jar",
-   "sha1": "e646970e0d5fc23a78c2bc155e025819f2c56379",
-   "tamanho": 410221,
-   "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/rPdp8rQH/fwa%2B1.21.1-neoforge-1.3.7-patch.2.jar"
+   "caminho": "mods/fwa+1.21.1-neoforge-1.3.10.jar",
+   "sha1": "cce4dcc01733228ca300aa0a4243caee8e1ee15a",
+   "tamanho": 410968,
+   "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/hLXAMrG5/fwa%2B1.21.1-neoforge-1.3.10.jar"
   },
   {
-   "caminho": "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
-   "sha1": "5cfe835472a5c5457ae9ac192d9d7b317454d5ac",
-   "tamanho": 634531,
-   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/Grwn5rUB/geckolib-neoforge-1.21.1-4.9.3.jar"
+   "caminho": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+   "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+   "tamanho": 639024,
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar"
   },
   {
    "caminho": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
@@ -504,10 +504,10 @@
    "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/JfqnpP2Z/handcrafted-neoforge-1.21.1-4.0.3.jar"
   },
   {
-   "caminho": "mods/create_hypertube-0.6.0-NEOFORGE.jar",
-   "sha1": "8004b4b3959364609906ea4d7bf409add879a222",
-   "tamanho": 546142,
-   "url": "https://cdn.modrinth.com/data/ATDdrG1y/versions/qYjOyvgW/create_hypertube-0.6.0-NEOFORGE.jar"
+   "caminho": "mods/create_hypertube-0.6.1-NEOFORGE.jar",
+   "sha1": "c62fb925810ab0b59488d0c43d35fc7301ffc51e",
+   "tamanho": 551681,
+   "url": "https://cdn.modrinth.com/data/ATDdrG1y/versions/j9cqY9tG/create_hypertube-0.6.1-NEOFORGE.jar"
   },
   {
    "caminho": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -588,10 +588,16 @@
    "url": "https://cdn.modrinth.com/data/AVq17PqV/versions/kAbmpvF3/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar"
   },
   {
-   "caminho": "mods/letsdo-meadow-neoforge-1.4.10.jar",
-   "sha1": "dd30b394460c7994de8ab22e3ea0bf7d61fa42c6",
-   "tamanho": 2965222,
-   "url": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/7lmxOKYR/letsdo-meadow-neoforge-1.4.10.jar"
+   "caminho": "mods/letsdo-foundation-neoforge-1.1.0.jar",
+   "sha1": "48ee531fe6830bfb715d3de3ae64686e570cf034",
+   "tamanho": 784047,
+   "url": "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar"
+  },
+  {
+   "caminho": "mods/letsdo-meadow-neoforge-1.4.11.jar",
+   "sha1": "ee0620ba093849dafce0f876b61e12a10382fac3",
+   "tamanho": 2294688,
+   "url": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/7Vh0PDaP/letsdo-meadow-neoforge-1.4.11.jar"
   },
   {
    "caminho": "mods/letsdo-vinery-neoforge-1.5.6.jar",
@@ -702,16 +708,16 @@
    "url": "https://cdn.modrinth.com/data/QdG47OkI/versions/X2U8ceG9/modelfix-1.21-1.10.jar"
   },
   {
-   "caminho": "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar",
-   "sha1": "52c008540c7dc2cc451f7e939a885d7462c9ae72",
-   "tamanho": 614138,
-   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/ZDZENbHH/modernfix-neoforge-5.27.27%2Bmc1.21.1.jar"
+   "caminho": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+   "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+   "tamanho": 643128,
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
   },
   {
-   "caminho": "mods/moonlight-1.21.1-3.8.3-neoforge.jar",
-   "sha1": "046821d548a1269164c792bab46d55798085c285",
-   "tamanho": 2327347,
-   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/yBea1yLM/moonlight-1.21.1-3.8.3-neoforge.jar"
+   "caminho": "mods/moonlight-1.21.1-3.9.2-neoforge.jar",
+   "sha1": "b5d9f7f7ec820ba7757ff4982222a5805b8ae8ef",
+   "tamanho": 2392620,
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/GqMmkb57/moonlight-1.21.1-3.9.2-neoforge.jar"
   },
   {
    "caminho": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
@@ -750,10 +756,10 @@
    "url": "https://cdn.modrinth.com/data/1s5x833P/versions/zGwTcpmb/neruina-3.3.5%2B1.21.1-neoforge.jar"
   },
   {
-   "caminho": "mods/nexuslib-neoforge-1.21.1-1.2.1.jar",
-   "sha1": "68955d044ab5f099429eb582b8df8c9b4fc6a90d",
-   "tamanho": 159949,
-   "url": "https://cdn.modrinth.com/data/bgDhVmqz/versions/vD6YQ9AA/nexuslib-neoforge-1.21.1-1.2.1.jar"
+   "caminho": "mods/nexuslib-neoforge-1.21.1-1.2.2.jar",
+   "sha1": "75f85c9595defbf881facc087e06ca105a0f219e",
+   "tamanho": 180071,
+   "url": "https://cdn.modrinth.com/data/bgDhVmqz/versions/y8nzE8x2/nexuslib-neoforge-1.21.1-1.2.2.jar"
   },
   {
    "caminho": "mods/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
@@ -810,10 +816,10 @@
    "url": "https://cdn.modrinth.com/data/zAIE84Ch/versions/S4sgtEdS/Quick%20Skin%20-%20NeoForge%20-%201.21.1-4.2.0.jar"
   },
   {
-   "caminho": "mods/reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar",
-   "sha1": "e9e6d101b31acb51539141937ad5b069ff2ccc4d",
-   "tamanho": 258894,
-   "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/XjF2IkL8/reeses-sodium-options-neoforge-2.2.4%2Bmc1.21.1.jar"
+   "caminho": "mods/reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
+   "sha1": "2222aa3ad9aa9688b63f7640a6015467c06691c1",
+   "tamanho": 266738,
+   "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nRS0RBpc/reeses-sodium-options-neoforge-2.2.6%2Bmc1.21.1.jar"
   },
   {
    "caminho": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
@@ -828,10 +834,10 @@
    "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar"
   },
   {
-   "caminho": "mods/rightclickharvest-neoforge-4.7.1+1.21.1.jar",
-   "sha1": "217830521d3086bec2ed4e420af8b17d92c7a157",
-   "tamanho": 287188,
-   "url": "https://cdn.modrinth.com/data/Cnejf5xM/versions/EjnJWMLk/rightclickharvest-neoforge-4.7.1%2B1.21.1.jar"
+   "caminho": "mods/rightclickharvest-neoforge-4.7.2-1.21.1.jar",
+   "sha1": "e3a13ebe2468dd0cfd8485a57287ee8b1db725eb",
+   "tamanho": 288106,
+   "url": "https://cdn.modrinth.com/data/Cnejf5xM/versions/HyE2GtVg/rightclickharvest-neoforge-4.7.2-1.21.1.jar"
   },
   {
    "caminho": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
@@ -882,28 +888,28 @@
    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar"
   },
   {
-   "caminho": "mods/sophisticatedbackpacks-1.21.1-3.26.21.2249.jar",
-   "sha1": "940e93e9eaaf7db50c308c2a849a471830f6c1ea",
-   "tamanho": 1265683,
-   "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/tJnK2DE1/sophisticatedbackpacks-1.21.1-3.26.21.2249.jar"
+   "caminho": "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+   "sha1": "63a84fe0e3bb78fdaa55a0b2e6d97b00c3765d79",
+   "tamanho": 1272052,
+   "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/8YikAvYD/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar"
   },
   {
-   "caminho": "mods/sophisticatedcore-1.21.1-1.5.38.2484.jar",
-   "sha1": "d03c42d2f00ddec0bf999b3525afe85dba6c6e46",
-   "tamanho": 1855171,
-   "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/hhok4NTk/sophisticatedcore-1.21.1-1.5.38.2484.jar"
+   "caminho": "mods/sophisticatedcore-1.21.1-1.5.44.2506.jar",
+   "sha1": "b5a2a4dfa3f95502b1f83b627820b14e7a9a2108",
+   "tamanho": 1857409,
+   "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/rgBL8ySN/sophisticatedcore-1.21.1-1.5.44.2506.jar"
   },
   {
-   "caminho": "mods/sophisticatedstorage-1.21.1-1.6.19.2234.jar",
-   "sha1": "c0ed6343dd6aba82921ae704daf65c5b15eec4d7",
-   "tamanho": 2097594,
-   "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/acJAaBrG/sophisticatedstorage-1.21.1-1.6.19.2234.jar"
+   "caminho": "mods/sophisticatedstorage-1.21.1-1.6.24.2256.jar",
+   "sha1": "cbad9c766a7ab21f68431a56f6c83de56d540108",
+   "tamanho": 2115476,
+   "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/Nvhhh8x5/sophisticatedstorage-1.21.1-1.6.24.2256.jar"
   },
   {
-   "caminho": "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar",
-   "sha1": "423cc6d71f686935ad894cef433c563532bfea51",
-   "tamanho": 148042,
-   "url": "https://cdn.modrinth.com/data/MJ0hdevs/versions/xePmjcI1/sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar"
+   "caminho": "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
+   "sha1": "b65e0dcce0bab4e979393f29b259fc2d859daf64",
+   "tamanho": 182041,
+   "url": "https://cdn.modrinth.com/data/MJ0hdevs/versions/5zj70a5y/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar"
   },
   {
    "caminho": "mods/spark-1.10.124-neoforge.jar",
@@ -942,10 +948,10 @@
    "url": "https://cdn.modrinth.com/data/sHO3MhQx/versions/BOTN7zzN/struts-1.3.1.jar"
   },
   {
-   "caminho": "mods/supplementaries-1.21.1-4.1.3-neoforge.jar",
-   "sha1": "5fc5038ef40e472db8af3efe72acb6cd54156535",
-   "tamanho": 13944682,
-   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/lTN2U3b1/supplementaries-1.21.1-4.1.3-neoforge.jar"
+   "caminho": "mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
+   "sha1": "61932662ec2d95634a7685543a58b2cc99125e11",
+   "tamanho": 13944698,
+   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar"
   },
   {
    "caminho": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
@@ -1002,10 +1008,10 @@
    "url": "https://cdn.modrinth.com/data/zuARv1N7/versions/WphbaJfQ/vista-1.21.1-5.6.9-neoforge.jar"
   },
   {
-   "caminho": "mods/waystones-neoforge-1.21.1-21.1.47.jar",
-   "sha1": "51c3390c2555416979905f9d1b05ebc1a4de29c8",
-   "tamanho": 1254420,
-   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/sE6fMBGR/waystones-neoforge-1.21.1-21.1.47.jar"
+   "caminho": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
+   "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
+   "tamanho": 1254655,
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar"
   },
   {
    "caminho": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
@@ -1056,16 +1062,28 @@
    "url": "https://cdn.modrinth.com/data/C1MoWQlb/versions/aoJSybb5/zipline-1.5.3%2B1.21.1-neoforge.jar"
   },
   {
-   "caminho": "shaderpacks/ComplementaryReimagined_r5.10.zip",
-   "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea",
-   "tamanho": 567387,
-   "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip"
+   "caminho": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+   "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+   "tamanho": 567666,
+   "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
   },
   {
    "caminho": "mods/lareira-fixes-1.0.0.jar",
    "sha1": "92a188f642f4208db827c00592fc079808e18440",
    "tamanho": 1922,
    "url": "https://raw.githubusercontent.com/ramosbezzu/chale-e-engrenagens/main/mods-proprios/jars/lareira-fixes-1.0.0.jar"
+  },
+  {
+   "caminho": "mods/lareira-silex-1.0.0.jar",
+   "sha1": "b6eadebc1bd828c321682e892a1afe99502740ee",
+   "tamanho": 1892,
+   "url": "https://raw.githubusercontent.com/ramosbezzu/chale-e-engrenagens/main/mods-proprios/jars/lareira-silex-1.0.0.jar"
+  },
+  {
+   "caminho": "mods/lareira-colheita-1.0.0.jar",
+   "sha1": "9b323a5418396f6d21b699b58dd134fa74a4ce7b",
+   "tamanho": 17594,
+   "url": "https://raw.githubusercontent.com/ramosbezzu/chale-e-engrenagens/main/mods-proprios/jars/lareira-colheita-1.0.0.jar"
   }
  ],
  "pacotes": [
@@ -1099,7 +1117,7 @@
   },
   {
    "caminho": "config/iris.properties",
-   "conteudo": "shaderPack=ComplementaryReimagined_r5.10.zip\nenableShaders=false\n"
+   "conteudo": "shaderPack=ComplementaryReimagined_r5.10.1.zip\nenableShaders=false\n"
   },
   {
    "caminho": "config/quickskin-server.json",
@@ -1180,6 +1198,25 @@
   }
  ],
  "historico": [
+  {
+   "versao": "1.5.0",
+   "data": "2026-12-04",
+   "titulo": "Sílex vira tesouro e frutas pelo mundo todo",
+   "novidades": [
+    "Sílex finalmente serve para alguma coisa: no Triturador ou na Mó do Create, cada sílex tem 50% de chance de virar pólvora e 50% de virar redstone",
+    "E para os corajosos: 64 blocos de sílex no Compactador do Create têm 70% de chance de virar um diamante e 30% de virar um bloco de carvão",
+    "Frutas e hortas silvestres agora nascem também nos biomas do Biomes O' Plenty e do Terralith: árvores de maçã, pera, laranja, limão, figo, manga, pêssego e companhia, mirtilo nas florestas frias, abacaxi na praia, uvas e macieiras do Vinery nos campos, pimentão, café e algodão",
+    "As frutas novas só aparecem em partes do mapa que ainda não foram exploradas",
+    "Atualizações de vários mods: Create Aeronautics, Supplementaries, mochilas e baús Sophisticated, EasyLAN, Waystones e outros"
+   ],
+   "compativel": [
+    "Mundos da 1.4.2 abrem normalmente",
+    "Nada some do mundo: só entram receitas e lugares novos para as plantas nascerem"
+   ],
+   "incompativel": [
+    "Quem joga junto precisa atualizar junto: abra o Lareira e clique em Atualizar antes de entrar"
+   ]
+  },
   {
    "versao": "1.4.2",
    "data": "2026-11-25",
@@ -1418,7 +1455,7 @@
  ],
  "anteriores": [
   {
-   "versao": "1.4.1",
+   "versao": "1.4.2",
    "minecraft": "1.21.1",
    "neoforge": "21.1.265",
    "arquivos": [
@@ -2471,6 +2508,12 @@
      "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea",
      "tamanho": 567387,
      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip"
+    },
+    {
+     "caminho": "mods/lareira-fixes-1.0.0.jar",
+     "sha1": "92a188f642f4208db827c00592fc079808e18440",
+     "tamanho": 1922,
+     "url": "https://raw.githubusercontent.com/ramosbezzu/chale-e-engrenagens/main/mods-proprios/jars/lareira-fixes-1.0.0.jar"
     }
    ],
    "pacotes": [
