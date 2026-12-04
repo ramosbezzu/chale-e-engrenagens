@@ -1,0 +1,37 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "createaddition:biomass"
+    },
+    {
+      "item": "createaddition:biomass"
+    },
+    {
+      "item": "createaddition:biomass"
+    },
+    {
+      "item": "createaddition:biomass"
+    },
+    {
+      "item": "createaddition:biomass"
+    },
+    {
+      "item": "createaddition:biomass"
+    },
+    {
+      "item": "createaddition:biomass"
+    },
+    {
+      "item": "createaddition:biomass"
+    },
+    {
+      "item": "createaddition:biomass"
+    }
+  ],
+  "results": [
+    {
+      "id": "createaddition:biomass_pellet"
+    }
+  ]
+}

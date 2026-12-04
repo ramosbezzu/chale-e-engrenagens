@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "farmersdelight:straw_bale"
+    }
+  ],
+  "processing_time": 400,
+  "results": [
+    {
+      "id": "createaddition:biomass",
+      "count": 9
+    },
+    {
+      "id": "createaddition:biomass",
+      "count": 2,
+      "chance": 0.5
+    }
+  ]
+}

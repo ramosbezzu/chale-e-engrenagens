@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "solarpunk"
+    }
+  ],
+  "values": {
+    "createaddition:biomass": {
+      "burn_time": 1600
+    },
+    "solarpunk:biomass": {
+      "burn_time": 1600
+    }
+  }
+}

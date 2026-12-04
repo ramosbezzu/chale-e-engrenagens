@@ -2,7 +2,7 @@
   "id": "chale",
   "name": "Chale & Engrenagens",
   "titulo": "Chalé & Engrenagens",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "summary": "Vanilla plus cozy em NeoForge 1.21.1: Create com eletricidade, armas e canhões, Create Aeronautics, AE2, Immersive Engineering, comidas, biomas, animais, decoração de Natal e casa tecnológica, otimizado para PC fraco.",
   "minecraft": "1.21.1",
   "neoforge": "21.1.265",
@@ -203,7 +203,8 @@
   "proprios": [
     "lareira-fixes",
     "lareira-silex",
-    "lareira-colheita"
+    "lareira-colheita",
+    "lareira-biomassa"
   ],
   "ajustes": [
     {
@@ -263,6 +264,25 @@
     }
   ],
   "historico": [
+    {
+      "versao": "1.6.0",
+      "data": "2026-12-04",
+      "titulo": "Biomassa de palha e óleo de cozinha",
+      "novidades": [
+        "Palha agora vira Biomassa: na Mó, no Triturador do Create ou no Crusher do Immersive Engineering (o fardo de palha dá 9 de uma vez)",
+        "Biomassa virou combustível: queima como um carvão na fornalha e alimenta o Blaze Burner do Create",
+        "Pelota de Biomassa: junte 9 Biomassas no Compactador do Create. Cada pelota queima como um balde de lava",
+        "Óleo de Semente aquecido vira Cooking Oil (óleo de cozinha): no Misturador com Blaze Burner (garrafa de vidro + óleo), ou o balde de óleo na fornalha ou na frente do ventilador com lava (1 balde dá 4 garrafas)"
+      ],
+      "compativel": [
+        "Mundos da 1.5.0 abrem normalmente",
+        "Nada some do mundo: só mudam receitas e combustíveis"
+      ],
+      "incompativel": [
+        "Quem joga junto precisa atualizar junto: abra o Lareira e clique em Atualizar antes de entrar",
+        "A Pelota de Biomassa agora pede 9 Biomassas no Compactador (antes era 1), mas rende muito mais"
+      ]
+    },
     {
       "versao": "1.5.0",
       "data": "2026-12-04",

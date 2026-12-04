@@ -1,0 +1,66 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "lareira_biomassa"
+version = "${versao}"
+displayName = "Lareira Biomassa"
+authors = "Lareira"
+description = '''
+Biomassa do Create Crafts & Additions como combustivel e oleo de semente virando oleo de cozinha.
+1.0.0: palha no Mo, no Triturador ou no Crusher do IE vira Biomassa; Biomassa queima como carvao
+(fornalha e Blaze Burner); 9 Biomassas no Compactador viram 1 Pelota de Biomassa, que queima como
+um balde de lava; Oleo de Semente aquecido (Misturador com Blaze Burner, fornalha ou ventilador com
+lava) vira Cooking Oil do Rustic Delight.
+'''
+
+[[dependencies.lareira_biomassa]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+# AFTER: a receita da Pelota de Biomassa daqui substitui a do Crafts & Additions (o mod que carrega depois ganha).
+[[dependencies.lareira_biomassa]]
+modId = "createaddition"
+type = "required"
+versionRange = "[1.7,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_biomassa]]
+modId = "create"
+type = "required"
+versionRange = "[6.0,7)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_biomassa]]
+modId = "farmersdelight"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_biomassa]]
+modId = "rusticdelight"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_biomassa]]
+modId = "immersiveengineering"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.lareira_biomassa]]
+modId = "solarpunk"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"

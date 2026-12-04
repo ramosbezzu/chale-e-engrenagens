@@ -2518,5 +2518,19 @@
     },
     "file": "lareira-colheita-1.0.0.jar",
     "license": "MIT"
+  },
+  {
+    "slug": "lareira-biomassa",
+    "title": "Lareira Biomassa",
+    "group": "Proprios",
+    "version": "1.0.0",
+    "type": "release",
+    "published": null,
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "file": "lareira-biomassa-1.0.0.jar",
+    "license": "MIT"
   }
 ]
